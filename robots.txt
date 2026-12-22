@@ -29,3 +29,5 @@ User-agent: Bingbot
 Allow: /
 
 Sitemap: https://gasan.hprinter.co.kr/sitemap.xml
+
+#DaumWebMasterTool:6731939292c16a077a47da09f43c42ab3cac51c98c4640553e94b7847b13e880:ANvGM16H7lreemQleAEgWQ==
